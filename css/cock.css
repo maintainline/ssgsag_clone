@@ -1,0 +1,173 @@
+.cock {
+  background-color: #f7f7ff;
+  height: 523px;
+  border-top: 1px solid#ebebeb;
+  border-bottom: 1px solid#ebebeb;
+  padding: 56px 16px;
+}
+
+.cock_wrap {
+  width: 1024px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+
+  background-color: rgb(247 247 255);
+}
+
+.cock_main_title {
+  margin: 0;
+  width: 100%;
+  padding-left: 15px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.cock_main_title b {
+  font-size: 24px;
+  font-weight: 700;
+  color: #5a64f9;
+}
+.cock_list {
+  display: flex;
+  /* flex-wrap: wrap; */
+  /* white-space: nowrap; */
+  gap: 8px;
+  width: 100%;
+}
+
+.cock_item {
+  flex-direction: column;
+  flex-wrap: wrap;
+
+  display: flex;
+  width: 25%;
+}
+
+.cock_item_box {
+  transform: translateY(-2%);
+  background-color: none;
+  border-radius: 15px;
+
+  width: 100%;
+  height: 351px;
+  cursor: pointer;
+  padding: 8px 8px 12px 8px;
+}
+.cock_item_box::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+}
+
+.cock_item_box:hover::before {
+  background-color: #ebedf6;
+  z-index: 0;
+}
+
+.cock_item_preview {
+  position: relative;
+  width: 100%;
+  height: 224px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 13px;
+  z-index: 1;
+  overflow: hidden;
+}
+.cock_item_preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 13px;
+  /* 부드럽게 확대되도록 설정 */
+  transition: transform 0.4s ease;
+  transform-origin: center center;
+}
+
+.cock_item_preview:hover img {
+  /* 확대 */
+  transform: scale(1.1);
+}
+
+.cock_item_preview::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  border-radius: 13px;
+  z-index: 2;
+  z-index: 2;
+}
+
+.cock_text {
+  position: relative;
+  margin: 0 4px;
+  /* 텍스트 요소는 무조건 block , 아래 act display 안먹음  */
+  display: block;
+  z-index: 10;
+}
+.cock_act {
+  margin-top: 12px;
+  margin-bottom: 4px;
+  display: inline-block;
+  background-color: #e7ebfe;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #3e6cf4;
+  padding: 5px;
+}
+.cock_title {
+  font-size: 15px;
+  font-weight: 500;
+  color: #424244;
+  /* transition: all 0.3s; */
+}
+
+.cock_day {
+  margin-right: auto;
+}
+
+.cock_day b {
+  font-size: 17px;
+
+  color: #1b1b1c;
+}
+
+/* 반응형 */
+@media all and (max-width: 768px) {
+  .cock {
+    padding: 32px 16px;
+    height: auto;
+  }
+  .cock_wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .cock_main_title {
+    font-size: 18px;
+  }
+  .cock_main_title b {
+    font-size: 18px;
+  }
+  .cock_item {
+    margin: 0 20px;
+    width: 48%;
+    max-width: 320px;
+  }
+  .cock_list {
+    flex-wrap: wrap;
+  }
+}
